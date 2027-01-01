@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="86" viewBox="0 0 300 86" role="img" aria-labelledby="quote">
+  <title id="quote">THE CREATIVE PART IS STILL HUMAN. Every experiment begins with a quiet ‘what if?’ A good bug report reads like a detective story. Sometimes the best code is the code you delete.</title>
+  <style>
+    .cover { fill: #0d1117 }
+    .cursor { fill: #56d4a2 }
+    @media (prefers-reduced-motion: no-preference) {
+      /* Each quote gets one full nine-second typing cycle. */
+      .quote { animation: displayQuote 36s step-end infinite }
+      .quote:nth-of-type(2) { animation-delay: 9s }
+      .quote:nth-of-type(3) { animation-delay: 18s }
+      .quote:nth-of-type(4) { animation-delay: 27s }
+      .short { animation: displayQuote 36s step-end infinite }
+      .long { animation: longQuotes 36s step-end infinite }
+      .short .first { --width: 170px; --count: 17 }
+      .short .second { --width: 150px; --count: 15 }
+      .first { animation: first 9s steps(var(--count, 23), end) infinite }
+      .second { animation: second 9s steps(var(--count, 23), end) infinite }
+      rect.cursor { animation: blink 1s steps(2, jump-none) infinite }
+      .first > .cursor { animation: hide 9s step-end infinite }
+      .second > .cursor { animation: show 9s step-end infinite }
+    }
+    @keyframes displayQuote {
+      0% { opacity: 1 }
+      25%, 100% { opacity: 0 }
+    }
+    @keyframes longQuotes {
+      0% { opacity: 0 }
+      25%, 100% { opacity: 1 }
+    }
+    @keyframes first {
+      0%, 5% { transform: translateX(0) }
+      25%, 100% { transform: translateX(var(--width, 230px)) }
+    }
+    @keyframes second {
+      0%, 28% { transform: translateX(0) }
+      48%, 100% { transform: translateX(var(--width, 230px)) }
+    }
+    @keyframes blink { from { opacity: 1 } to { opacity: 0 } }
+    @keyframes hide { 0% { visibility: visible } 28%, 100% { visibility: hidden } }
+    @keyframes show { 0% { visibility: hidden } 28%, 100% { visibility: visible } }
+  </style>
+  <rect width="300" height="86" rx="9" fill="#0d1117"/>
+  <g fill="#e6edf3" font-family="monospace" font-size="16">
+    <text x="14" y="36" fill="#ff6b6b">#</text>
+    <g class="quote" opacity="1">
+      <text x="34" y="36" textLength="170" lengthAdjust="spacingAndGlyphs">THE CREATIVE PART</text>
+      <text x="34" y="61" textLength="150" lengthAdjust="spacingAndGlyphs">IS STILL HUMAN.</text>
+    </g>
+    <g class="quote" opacity="0">
+      <text x="34" y="36" textLength="230" lengthAdjust="spacingAndGlyphs">Every experiment begins</text>
+      <text x="34" y="61" textLength="230" lengthAdjust="spacingAndGlyphs">with a quiet ‘what if?’</text>
+    </g>
+    <g class="quote" opacity="0">
+      <text x="34" y="36" textLength="230" lengthAdjust="spacingAndGlyphs">A good bug report reads</text>
+      <text x="34" y="61" textLength="230" lengthAdjust="spacingAndGlyphs">like a detective story.</text>
+    </g>
+    <g class="quote" opacity="0">
+      <text x="34" y="36" textLength="230" lengthAdjust="spacingAndGlyphs">Sometimes the best code</text>
+      <text x="34" y="61" textLength="230" lengthAdjust="spacingAndGlyphs">is the code you delete.</text>
+    </g>
+  </g>
+  <g class="short">
+    <g transform="translate(170 0)" class="cover first">
+      <rect x="34" y="19" width="230" height="22"/>
+      <g class="cursor" visibility="hidden"><rect class="cursor" x="35" y="22" width="8" height="17"/></g>
+    </g>
+    <g transform="translate(150 0)" class="cover second">
+      <rect x="34" y="44" width="230" height="22"/>
+      <g class="cursor"><rect class="cursor" x="35" y="47" width="8" height="17"/></g>
+    </g>
+  </g>
+  <g class="long" opacity="0">
+    <g transform="translate(230 0)" class="cover first">
+      <rect x="34" y="19" width="230" height="22"/>
+      <g class="cursor" visibility="hidden"><rect class="cursor" x="35" y="22" width="8" height="17"/></g>
+    </g>
+    <g transform="translate(230 0)" class="cover second">
+      <rect x="34" y="44" width="230" height="22"/>
+      <g class="cursor"><rect class="cursor" x="35" y="47" width="8" height="17"/></g>
+    </g>
+  </g>
+</svg>

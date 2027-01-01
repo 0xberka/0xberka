@@ -6,7 +6,7 @@
 [![Ghosts](https://komarev.com/ghpvc/?username=0xberka&label=Ghosts&color=000000)](#Ghosts)
 [![#StandWithPalestine](/assets/stand-with-palestine.svg)](#StandWithPalestine)
 
-<p>Learning, building, and improving through code.</p>
+<p><img src="./assets/terminal.svg" alt="THE CREATIVE PART IS STILL HUMAN. Every experiment begins with a quiet ‘what if?’ A good bug report reads like a detective story. Sometimes the best code is the code you delete."></p>
 
 <br clear="left">
 
