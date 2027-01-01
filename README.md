@@ -1,5 +1,5 @@
 
-<img align="left" src="./assets/awesome-penguin/awesome-penguin.gif">
+<img align="left" src="./assets/awesome-penguin/profile-spin.gif" width="308" alt="Spinning penguin and 0xberka GitHub avatar">
 
 ### Hello, Friend!
  

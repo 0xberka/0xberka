@@ -29,15 +29,15 @@
     }
     @keyframes first {
       0%, 5% { transform: translateX(0) }
-      25%, 100% { transform: translateX(var(--width, 230px)) }
+      20.8%, 100% { transform: translateX(var(--width, 230px)) }
     }
     @keyframes second {
-      0%, 28% { transform: translateX(0) }
-      48%, 100% { transform: translateX(var(--width, 230px)) }
+      0%, 23.8% { transform: translateX(0) }
+      39.6%, 100% { transform: translateX(var(--width, 230px)) }
     }
     @keyframes blink { from { opacity: 1 } to { opacity: 0 } }
-    @keyframes hide { 0% { visibility: visible } 28%, 100% { visibility: hidden } }
-    @keyframes show { 0% { visibility: hidden } 28%, 100% { visibility: visible } }
+    @keyframes hide { 0% { visibility: visible } 23.8%, 100% { visibility: hidden } }
+    @keyframes show { 0% { visibility: hidden } 23.8%, 100% { visibility: visible } }
   </style>
   <rect width="300" height="86" rx="9" fill="#0d1117"/>
   <g fill="#e6edf3" font-family="monospace" font-size="16">
